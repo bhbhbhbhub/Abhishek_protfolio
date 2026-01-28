@@ -1077,54 +1077,56 @@
     </section>
 
     <!-- ====== PROJECTS ====== -->
-    <section id="projects">
-        <div class="container">
-            <p class="kicker">PORTFOLIO</p>
-            <h2 class="title reveal">Featured <span class="grad">Projects</span></h2>
-            <p class="sub reveal">A selection of data science and machine learning projects that demonstrate expertise
-                in building intelligent solutions.</p>
+    <!-- ====== PROJECTS ====== -->
+<section id="projects">
+    <div class="container">
+        <p class="kicker">PORTFOLIO</p>
+        <h2 class="title reveal">Featured <span class="grad">Projects</span></h2>
+        <p class="sub reveal">End-to-end ML pipelines and business dashboards from my Data Science internship and personal work.</p>
 
-            <div class="grid3">
-                <article class="card reveal">
-                    <div class="badgeIcon">{ }</div>
-                    <h3>Image Classification with CNN</h3>
-                    <p>Developed a Deep Learning model using Convolutional Neural Networks to classify images across
-                        multiple categories, with data augmentation to improve robustness.</p>
-                    <div class="tags">
-                        <span class="tag">TensorFlow</span>
-                        <span class="tag">CNN</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">Deep Learning</span>
-                    </div>
-                </article>
+        <div class="grid3">
+            <article class="card reveal">
+                <div class="badgeIcon">⚙️</div>
+                <h3>Customer Churn Prediction</h3>
+                <p>Built LightGBM model with MLflow tracking and Optuna tuning (87% AUC); deployed FastAPI microservice (100+ pred/sec) with SHAP explainability for churn prevention.</p>
+                <div class="tags">
+                    <span class="tag">LightGBM</span>
+                    <span class="tag">MLflow</span>
+                    <span class="tag">FastAPI</span>
+                    <span class="tag">SHAP</span>
+                </div>
+                <a href="https://github.com/yourusername/churn-prediction" class="project-link" target="_blank">View Code →</a>
+            </article>
 
-                <article class="card reveal">
-                    <div class="badgeIcon">♥</div>
-                    <h3>Health Insurance Cost Predictor</h3>
-                    <p>Built a regression model to predict insurance premiums based on age, BMI, smoking status, and
-                        location using feature engineering and model evaluation.</p>
-                    <div class="tags">
-                        <span class="tag">Scikit-learn</span>
-                        <span class="tag">Regression</span>
-                        <span class="tag">Pandas</span>
-                        <span class="tag">Matplotlib</span>
-                    </div>
-                </article>
+            <article class="card reveal">
+                <div class="badgeIcon">📊</div>
+                <h3>Power BI Executive Dashboard</h3>
+                <p>Designed C-suite dashboard for 5M+ sales records with DAX, AI visuals, cohort analysis, row-level security, and auto-refresh across multiple markets.</p>
+                <div class="tags">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">DAX</span>
+                    <span class="tag">Star Schema</span>
+                    <span class="tag">AI Visuals</span>
+                </div>
+                <a href="https://github.com/yourusername/powerbi-dashboard" class="project-link" target="_blank">View Code →</a>
+            </article>
 
-                <article class="card reveal">
-                    <div class="badgeIcon">▦</div>
-                    <h3>Netflix Movie Recommendation System</h3>
-                    <p>Created a recommendation engine using collaborative filtering and cosine similarity based on
-                        genre similarity and user behavior patterns.</p>
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Collaborative Filtering</span>
-                        <span class="tag">Cosine Similarity</span>
-                    </div>
-                </article>
-            </div>
+            <article class="card reveal">
+                <div class="badgeIcon">🖼️</div>
+                <h3>Image Captioning (ViT)</h3>
+                <p>Fine-tuned Vision Transformer on MS-COCO dataset (91% BLEU-4); implemented cross-attention and RLHF to reduce hallucination by 40% on 100K+ samples.</p>
+                <div class="tags">
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">Vision Transformer</span>
+                    <span class="tag">RLHF</span>
+                    <span class="tag">MS-COCO</span>
+                </div>
+                <a href="https://github.com/yourusername/image-captioning" class="project-link" target="_blank">View Code →</a>
+            </article>
         </div>
-    </section>
+      </div>
+   </section>
+
 
     <!-- ====== CERTIFICATIONS ====== -->
     <section id="certs">
@@ -1244,5 +1246,6 @@
         document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 </body>
+
 
 </html>
